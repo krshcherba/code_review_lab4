@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="md__r_e_a_d_m_e" kind="page">
+    <compoundname>md__r_e_a_d_m_e</compoundname>
+    <title>Getting Started</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><anchor id="md__r_e_a_d_m_e_1autotoc_md0"/></para>
+<para>Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.</para>
+<sect1 id="md__r_e_a_d_m_e_1autotoc_md1">
+<title>Folder Structure</title><para>The workspace contains two folders by default, where:</para>
+<para><itemizedlist>
+<listitem><para><computeroutput>src</computeroutput>: the folder to maintain sources</para>
+</listitem><listitem><para><computeroutput>lib</computeroutput>: the folder to maintain dependencies</para>
+</listitem></itemizedlist>
+</para>
+<para>Meanwhile, the compiled output files will be generated in the <computeroutput>bin</computeroutput> folder by default.</para>
+<para><blockquote><para>If you want to customize the folder structure, open <computeroutput>.vscode/settings.json</computeroutput> and update the related settings there. </para>
+</blockquote></para>
+</sect1>
+<sect1 id="md__r_e_a_d_m_e_1autotoc_md2">
+<title>Dependency Management</title><para>The <computeroutput>JAVA PROJECTS</computeroutput> view allows you to manage your dependencies. More details can be found <ulink url="https://github.com/microsoft/vscode-java-dependency#manage-dependencies">here</ulink>. </para>
+</sect1>
+    </detaileddescription>
+    <location file="README.md"/>
+  </compounddef>
+</doxygen>

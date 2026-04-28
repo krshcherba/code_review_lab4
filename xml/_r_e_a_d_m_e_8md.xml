@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="_r_e_a_d_m_e_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">##<sp/>Getting<sp/>Started</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Welcome<sp/>to<sp/>the<sp/>VS<sp/>Code<sp/>Java<sp/>world.<sp/>Here<sp/>is<sp/>a<sp/>guideline<sp/>to<sp/>help<sp/>you<sp/>get<sp/>started<sp/>to<sp/>write<sp/>Java<sp/>code<sp/>in<sp/>Visual<sp/>Studio<sp/>Code.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Folder<sp/>Structure</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>workspace<sp/>contains<sp/>two<sp/>folders<sp/>by<sp/>default,<sp/>where:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">-<sp/>`src`:<sp/>the<sp/>folder<sp/>to<sp/>maintain<sp/>sources</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>`lib`:<sp/>the<sp/>folder<sp/>to<sp/>maintain<sp/>dependencies</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Meanwhile,<sp/>the<sp/>compiled<sp/>output<sp/>files<sp/>will<sp/>be<sp/>generated<sp/>in<sp/>the<sp/>`bin`<sp/>folder<sp/>by<sp/>default.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">&gt;<sp/>If<sp/>you<sp/>want<sp/>to<sp/>customize<sp/>the<sp/>folder<sp/>structure,<sp/>open<sp/>`.vscode/settings.json`<sp/>and<sp/>update<sp/>the<sp/>related<sp/>settings<sp/>there.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Dependency<sp/>Management</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>`JAVA<sp/>PROJECTS`<sp/>view<sp/>allows<sp/>you<sp/>to<sp/>manage<sp/>your<sp/>dependencies.<sp/>More<sp/>details<sp/>can<sp/>be<sp/>found<sp/>[here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).</highlight></codeline>
+    </programlisting>
+    <location file="README.md"/>
+  </compounddef>
+</doxygen>
